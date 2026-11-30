@@ -1,0 +1,2 @@
+{"__type":"$$EventMessage","id":"fe0cb3f7-4f72-41c5-b4cf-464b8fe991c8","ts":"2026-11-27T16:59:24.774-03:00","eventName":"n8n.worker.started","message":"n8n.worker.started","payload":{"workerId":"worker-6b6772483331"}}
+{"__type":"$$EventMessageConfirm","confirm":"fe0cb3f7-4f72-41c5-b4cf-464b8fe991c8","ts":"2026-11-27T16:59:24.778-03:00","source":{"id":"0","name":"eventBus"}}
